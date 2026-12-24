@@ -8,8 +8,10 @@ resource lifecycle.
 
 The package is in alpha and supports Python 3.11–3.14:
 
+From the Orbit workspace root, install the package with:
+
 ```bash
-python -m pip install orbit-notifications
+python -m pip install -e ./orbit-notifications
 ```
 
 ## Contract
